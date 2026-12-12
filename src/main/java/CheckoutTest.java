@@ -4,6 +4,7 @@ public class CheckoutTest extends TestCase {
         super(testName);
     }
 
+
     @Override
     public void execute() {
         System.out.println("Executing checkout test..");

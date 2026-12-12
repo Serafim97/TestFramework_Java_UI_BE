@@ -14,9 +14,9 @@ public class TestRunner {
         tests.add(logoutTest);
 
         for(TestCase t : tests){
+            t.logTestStart();
             t.execute();
+            System.out.println("\n");
         }
-
     }
-
 }

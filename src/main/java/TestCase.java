@@ -1,9 +1,17 @@
 public abstract class TestCase {
 
-    protected String testName;
+    private String testName;
 
-    public TestCase(String testName){
-        testName = testName;
+    public String getTestName() {
+        return testName;
+    }
+
+    public TestCase(String testName) {
+        this.testName = testName;
+    }
+
+    public void logTestStart() {
+        System.out.println("Starting test: " + this.getTestName());
     }
 
     public abstract void execute();

@@ -1,0 +1,130 @@
+# QA MASTER - PROJECT PROGRESS
+
+Repository: TestFramework_Java_UI_BE
+GitHub: https://github.com/Serafim97/TestFramework_Java_UI_BE
+
+## 1. MAIN OBJECTIVE
+
+Build a Java-based test automation framework while developing independent coding fluency.
+
+Long-term technology roadmap:
+- Java
+- OOP and SOLID principles
+- Design Patterns
+- Maven
+- JUnit / TestNG
+- Selenium
+- Playwright
+- Cucumber
+- Spring
+- API / Backend testing
+- UI automation framework architecture
+
+Secondary objective:
+Become comfortable writing code independently, quickly and without relying on AI to implement everything.
+
+## 2. LEARNING APPROACH
+
+Available study time: Approximately 30 minutes/day.
+
+Each lesson follows this structure:
+
+1. Learn a concept.
+2. Implement it independently.
+3. Review implementation together.
+4. Discuss improvements and refactoring.
+5. Complete 2-5 coding-speed exercises.
+6. Move to the next topic.
+
+AI should act as a mentor and reviewer, not as the primary developer.
+
+## 3. PREVIOUSLY COVERED CONCEPTS
+
+Java:
+- Classes and objects
+- Constructors
+- Getters and setters
+- Encapsulation
+- toString()
+- Collections
+- Enums
+- Basic OOP principles
+- Exception handling and debugging
+- NullPointerException troubleshooting
+
+Practical exercises:
+- BankingAccountApp
+- AccountFactory
+- Strategy Pattern
+- TestCase / TestResult / TestSuite concepts
+- Basic test framework architecture
+
+## 4. CURRENT PROJECT
+
+Repository: TestFramework_Java_UI_BE
+
+Current learning topic:
+Inheritance, Abstraction and Polymorphism.
+
+Assignment completed by student, pending code review:
+
+- Refactor TestCase into an abstract class.
+- Create LoginTest extending TestCase.
+- Create CheckoutTest extending TestCase.
+- Create LogoutTest extending TestCase.
+- Implement individual execution logic.
+- Create a List<TestCase>.
+- Populate it with different test implementations.
+- Execute tests through a common runner using polymorphism.
+
+## 5. NEXT ACTIONS
+
+[ ] Review actual Java implementation.
+[ ] Check abstraction and inheritance.
+[ ] Check method overriding and polymorphism.
+[ ] Evaluate class responsibilities and encapsulation.
+[ ] Review collection handling.
+[ ] Review code readability and naming.
+[ ] Run the project and verify execution.
+[ ] Refactor where necessary.
+[ ] Complete coding-speed exercises.
+
+## 6. UPCOMING LEARNING ROADMAP
+
+After the current assignment:
+
+1. Deepen polymorphism and dynamic dispatch.
+2. Abstract classes vs interfaces.
+3. Composition vs inheritance.
+4. SOLID principles.
+5. Java collections in greater depth.
+6. Exception handling and custom exceptions.
+7. Generics.
+8. Maven project structure and dependencies.
+9. Unit testing.
+10. Test framework architecture.
+11. Selenium implementation.
+12. Playwright implementation.
+13. Selenium vs Playwright comparison.
+14. Cucumber and BDD.
+15. Spring integration.
+16. Backend/API automation.
+
+## 7. IMPORTANT RULES
+
+- Student writes the implementation.
+- AI reviews, explains and challenges the implementation.
+- Avoid jumping between topics without mastering the current one.
+- Coding-speed drills are mandatory.
+- Prioritize understanding over memorization.
+- Maintain this file after every significant learning milestone.
+
+## 8. CURRENT STATUS
+
+Current lesson: Inheritance, Abstraction and Polymorphism.
+
+Student reports assignment completed.
+
+Next checkpoint: Code review and refactoring.
+
+Resume trigger: qaMasterContinue
